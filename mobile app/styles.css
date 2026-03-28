@@ -1,0 +1,343 @@
+/* Classic elegant design for Kiira Cakes */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f5f0;
+}
+
+header {
+    background: linear-gradient(135deg, #d4a574 0%, #e8c4a0 100%);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo-placeholder {
+    text-align: center;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+}
+
+.logo-placeholder h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.2rem;
+}
+
+.logo-placeholder p {
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.logo-placeholder img {
+    max-width: 150px;
+    height: auto;
+    display: block;
+    margin: 0.5rem auto 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+nav li {
+    margin: 0 1.5rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+nav a:hover, nav a.active, .nav-link.active {
+    color: #f4e4d9;
+    position: relative;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 3px;
+    background: #fff;
+    border-radius: 2px;
+}
+
+.hero {
+    background: linear-gradient(rgba(212, 165, 116, 0.8), rgba(232, 196, 160, 0.8)), url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjEwMDAiIGZpbGw9IiNEMTRBNUYiIGZpbGwtb3BhY2l0eT0iMC4xIi8+PC9zdmc+');
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    margin-top: 80px;
+}
+
+.hero-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #d4a574;
+    color: #fff;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(212, 165, 116, 0.4);
+}
+
+.cta-button:hover {
+    background: #b88c5e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(212, 165, 116, 0.6);
+}
+
+.products {
+    padding: 100px 5% 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.products + section {
+    padding-top: 80px;
+}
+
+.products h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 4rem;
+    color: #8b4513;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 250px;
+    background: linear-gradient(45deg, #f0e6d9, #e8d5c4);
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #8b7355;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.image-placeholder::before {
+    content: '📸 Photo';
+    font-size: 1.1rem;
+}
+
+.images-row {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.images-row .image-placeholder {
+    flex: 1;
+    height: 180px;
+    min-width: 120px;
+}
+
+.product-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #8b4513;
+}
+
+.product-card p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.about, .contact {
+    padding: 60px 5%;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    background: rgba(255,255,255,0.8);
+    border-radius: 20px;
+    margin: 20px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.about h2, .contact h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: #8b4513;
+}
+
+.about p, .contact p {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+footer {
+    background: #8b4513;
+    color: #fff;
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        padding: 0.5rem 0;
+    }
+
+    .logo-placeholder h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-top: 0.5rem;
+    }
+
+    nav li {
+        margin: 0;
+    }
+
+    .hero {
+        height: 80vh;
+        margin-top: 70px;
+    }
+
+    .hero-content h2 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+
+    .products {
+        padding: 80px 5% 60px;
+    }
+
+    .products h2 {
+        font-size: 2.5rem;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .product-card {
+        padding: 1rem;
+    }
+
+    .images-row {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .images-row .image-placeholder {
+        height: 140px;
+    }
+
+    .about, .contact {
+        padding: 40px 5%;
+        margin: 20px auto;
+    }
+
+    .about h2, .contact h2 {
+        font-size: 2rem;
+    }
+
+    footer {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-placeholder h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+
+    .cta-button {
+        padding: 0.8rem 2rem;
+        font-size: 1rem;
+    }
+
+    .product-card h3 {
+        font-size: 1.5rem;
+    }
+}
+
